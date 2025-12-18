@@ -30,10 +30,10 @@ C:\Users\ivanz\source\repos\OpenGL_freeglut\OpenGL_freeglut\graphObject.h(319,39
   (компиляция исходного файла "OpenGL_freeglut.cpp")
       C:\Users\ivanz\source\repos\OpenGL_freeglut\OpenGL_freeglut\graphObject.h(319,39):
       контекст создания экземпляра шаблона (сначала самый старый)
-          C:\Users\ivanz\source\repos\OpenGL_freeglut\OpenGL_freeglut\OpenGL_freeglut.cpp(122,50):
-          выполняется компиляция ссылки на экземпляр класс шаблон функции "gCurveWithPoints<BezierCurve>"
+          C:\Users\ivanz\source\repos\OpenGL_freeglut\OpenGL_freeglut\OpenGL_freeglut.cpp(100,52):
+          выполняется компиляция ссылки на экземпляр класс шаблон функции "gCurveWithPoints<BSplineCurve>"
           C:\Users\ivanz\source\repos\OpenGL_freeglut\OpenGL_freeglut\graphObject.h(317,10):
-          во время компиляции функции-члена класс шаблон "bool gCurveWithPoints<BezierCurve>::isPicked(vector<2,int>)"
+          во время компиляции функции-члена класс шаблон "bool gCurveWithPoints<BSplineCurve>::isPicked(vector<2,int>)"
   
 C:\Users\ivanz\source\repos\OpenGL_freeglut\OpenGL_freeglut\graphObject.h(319,22): warning C4267: инициализация: преобразование из "size_t" в "const int"; возможна потеря данных
   (компиляция исходного файла "OpenGL_freeglut.cpp")

@@ -69,8 +69,8 @@ void setup() {
     );
     */
 
-    /*
-    ЗАДАНИЕ 3 - рисовка BSpline и Bezier с помощью динамичных точек
+    
+    //ЗАДАНИЕ 3 - рисовка BSpline и Bezier с помощью динамичных точек
 
     theWindow = new graphSpace("Bezier And BSpline Curve", -1.0, 1.0, -1.0, 1.0);
     std::vector<vector<2>> bezierPoints = {
@@ -104,7 +104,7 @@ void setup() {
         vector<3>::comps(0., 1., 0.),   // цвет кривой — зелёный
         vector<3>::comps(1., 0.5, 0.)   // цвет точек — оранжевый
     );
-    */
+    
 
 
     /*
